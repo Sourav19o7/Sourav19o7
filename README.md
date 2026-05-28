@@ -1,4 +1,4 @@
-# Hey, I'm Sourav 🦕
+# Hey, I'm Sourav 💻 
 
 Android developer by day, AI systems builder by night.
 
@@ -22,16 +22,16 @@ Android developer by day, AI systems builder by night.
 ### What I'm working on
 
 - 📱 **Cal AI** — Lead Android Developer, building high-quality mobile experiences (California)
-- 🏭 **Freelance @ Rezinix** — AI-powered shop-floor intelligence for jewelry quality control (XRF, OCR, BIS compliance)
-- 🤖 Autonomous YouTube agent pipeline for devotional content automation
+- 🖥️ **Freelance @ Rezinix** — AI-powered shop-floor intelligence for jewelry quality control (XRF, OCR, BIS compliance)
+- 🧠 Autonomous YouTube agent pipeline for devotional content automation
 - 🔬 XRF Rejection Prediction module on AWS SageMaker
 
 ---
 
 ### Career highlights
 
-- 🏆 Led Android dev at **Level SuperMind** — recognized as **Best App of 2023 in India**
-- 📉 Reduced app crash rate from 87% → 97% crash-free users
+- 📊 Led Android dev at **Level SuperMind** — recognized as **Best App of 2023 in India**
+- 📈 Reduced app crash rate from 87% → 97% crash-free users
 - 🎓 CS graduate from **Heritage Institute of Technology**
 - 🩺 Technical Lead at **Jarurat Care Foundation** — supporting cancer patients & research
 
