@@ -47,6 +47,3 @@ Data       →  MongoDB · ERP integrations
 Frontend   →  React.js · TypeScript
 ```
 
----
-
-*Mumbai-based. Always building.*
